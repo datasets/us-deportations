@@ -38,7 +38,7 @@ k = khsm[2024]
 adm, enf, rem, exp = k["Administrative Returns"], k["Enforcement Returns"], k["Removals"], k.get("Title 42 Expulsions", 0)
 khsm_total = {r[0]: r[1] for r in rows("khsm-repatriations-fy25m11.xlsx", "Annual Repatriations") if isinstance(r[0], int)}
 # KHSM rounds each cell to the nearest ten, so its own total is used (the parts may not sum)
-annual.append([2024, adm, enf, adm + enf, rem, exp or "", adm + enf + rem, khsm_total[2024], "OHSS Key Homeland Security Metrics: Repatriations"])
+annual.append([2024, adm, enf, adm + enf, rem, exp or "", khsm_total[2024] - exp, khsm_total[2024], "OHSS Key Homeland Security Metrics: Repatriations"])
 write("repatriations-by-year.csv",
       ["fiscal_year", "administrative_returns", "enforcement_returns", "returns", "removals", "title42_expulsions", "removals_and_returns", "total_repatriations", "source"], annual)
 
@@ -52,10 +52,16 @@ for r in rows("khsm-repatriations-fy25m11.xlsx", "Monthly Repatriation Type"):
         m = MONTHS[mname]
         y = fy - 1 if m >= 10 else fy
         monthly.setdefault((f"{y}-{m:02d}-01", fy), {})[r[2]] = r[3]
+# DHS's published monthly total (cells are rounded to ten, so the parts may not sum)
+mtotal = {}
+for r in rows("khsm-repatriations-fy25m11.xlsx", "Monthly Repatriations"):
+    if isinstance(r[0], int):
+        m = MONTHS[r[1].split()[1]]
+        mtotal[f"{r[0] - 1 if m >= 10 else r[0]}-{m:02d}-01"] = r[2]
 out = []
 for (d, fy), v in sorted(monthly.items()):
     adm, enf, rem, exp = (v.get(t, 0) for t in ("Administrative Returns", "Enforcement Returns", "Removals", "Title 42 Expulsions"))
-    out.append([d, fy, adm, enf, rem, exp, adm + enf + rem + exp])
+    out.append([d, fy, adm, enf, rem, exp, mtotal[d]])
 write("repatriations-by-month.csv", ["date", "fiscal_year", "administrative_returns", "enforcement_returns", "removals", "title42_expulsions", "total_repatriations"], out)
 
 # 3. ICE removals by fiscal year (ICE detention statistics)
