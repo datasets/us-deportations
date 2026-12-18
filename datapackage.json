@@ -1,0 +1,254 @@
+{
+  "name": "us-deportations",
+  "title": "US Deportations: Removals, Returns and Expulsions, 1892-2026",
+  "description": "Formal deportations from the US peaked at 432,000 in 2013, but for most of the past century most people sent out of the country were turned back without a removal order: 1.7 million returns in 2000 alone. Every fiscal year since 1892 of removals, returns and Title 42 expulsions from the Department of Homeland Security, monthly from 2009 to 2024, and ICE's own removal counts to July 2026.",
+  "status": "enriched",
+  "version": "2026.12.0",
+  "keywords": [
+    "US deportations by year",
+    "deportations under Trump",
+    "removals and returns",
+    "ICE removals",
+    "DHS repatriations",
+    "Title 42 expulsions",
+    "Obama deportations 2013",
+    "deportation statistics since 1892",
+    "Yearbook of Immigration Statistics Table 39",
+    "immigration enforcement data"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Works of the US federal government (DHS Office of Homeland Security Statistics; ICE): public domain in the United States under 17 U.S.C. 105",
+      "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DHS Office of Homeland Security Statistics, Yearbook of Immigration Statistics 2023, enforcement tables (Table 39: DHS repatriations, fiscal years 1892 to 2023)",
+      "path": "https://ohss.dhs.gov/system/files/2026-08/2026_0806_ohss_yearbook_enforcement_fy2023.xlsx"
+    },
+    {
+      "title": "DHS Office of Homeland Security Statistics, Key Homeland Security Metrics: Repatriations (to November 2024)",
+      "path": "https://ohss.dhs.gov/khsm/dhs-repatriations"
+    },
+    {
+      "title": "US Immigration and Customs Enforcement, Detention Management statistics (ICE removals, FY2022 to FY2026)",
+      "path": "https://www.ice.gov/detain/detention-management"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-18"
+  },
+  "resources": [
+    {
+      "name": "repatriations-by-year",
+      "path": "data/repatriations-by-year.csv",
+      "title": "DHS repatriations by type and fiscal year, 1892-2024",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "year",
+            "description": "US federal fiscal year (October to September since 1977; July to June before; 1976 has 15 months)."
+          },
+          {
+            "name": "administrative_returns",
+            "type": "integer",
+            "description": "Returns of people turned back at ports of entry after an administrative encounter (crew members kept on board since 2009, withdrawals of application for admission since 2018). Counted from 2009; earlier returns are all in enforcement_returns."
+          },
+          {
+            "name": "enforcement_returns",
+            "type": "integer",
+            "description": "Returns: confirmed departures without a removal order (voluntary departure, voluntary return), other than administrative returns. Not available before 1927."
+          },
+          {
+            "name": "returns",
+            "type": "integer",
+            "description": "Administrative plus enforcement returns (blank before 1927)."
+          },
+          {
+            "name": "removals",
+            "type": "integer",
+            "description": "Removals: compulsory, confirmed departures under an order of removal, which carry penalties on re-entry (what is usually meant by deportation)."
+          },
+          {
+            "name": "title42_expulsions",
+            "type": "integer",
+            "description": "Expulsions on public-health grounds under Title 42, March 2020 to May 2023."
+          },
+          {
+            "name": "removals_and_returns",
+            "type": "integer",
+            "description": "Removals plus returns."
+          },
+          {
+            "name": "total_repatriations",
+            "type": "integer",
+            "description": "Removals, returns and Title 42 expulsions."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "DHS Yearbook Table 39 (1892-2023) or the OHSS Key Homeland Security Metrics (2024)."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year"
+        ]
+      }
+    },
+    {
+      "name": "repatriations-by-month",
+      "path": "data/repatriations-by-month.csv",
+      "title": "DHS repatriations by type and month, October 2009 to November 2024",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Month (first day of the month)."
+          },
+          {
+            "name": "fiscal_year",
+            "type": "year",
+            "description": "Fiscal year the month falls in."
+          },
+          {
+            "name": "administrative_returns",
+            "type": "integer",
+            "description": "Administrative returns."
+          },
+          {
+            "name": "enforcement_returns",
+            "type": "integer",
+            "description": "Enforcement returns."
+          },
+          {
+            "name": "removals",
+            "type": "integer",
+            "description": "Removals."
+          },
+          {
+            "name": "title42_expulsions",
+            "type": "integer",
+            "description": "Title 42 expulsions."
+          },
+          {
+            "name": "total_repatriations",
+            "type": "integer",
+            "description": "Sum of the four."
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ]
+      }
+    },
+    {
+      "name": "ice-removals-by-year",
+      "path": "data/ice-removals-by-year.csv",
+      "title": "ICE removals by fiscal year, FY2022 to FY2026 (to 11 July 2026)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "fiscal_year",
+            "type": "year",
+            "description": "US federal fiscal year (October to September since 1977; July to June before; 1976 has 15 months)."
+          },
+          {
+            "name": "ice_removals",
+            "type": "integer",
+            "description": "Removals and returns carried out by ICE alone, as ICE counts them (not comparable with the DHS-wide figures, which add Border Patrol and port-of-entry repatriations)."
+          },
+          {
+            "name": "data_through",
+            "type": "date",
+            "description": "Date the count runs to; FY2022, FY2025 and FY2026 are not full years."
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "description": "ICE detention statistics file the count comes from."
+          }
+        ],
+        "primaryKey": [
+          "fiscal_year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "removals-and-returns",
+      "title": "From 1942 to 2010 most people sent out of the US left without a deportation order",
+      "description": "People removed under an order (dark) and returned without one (grey) each fiscal year, 1892 to 2024. Returns are not recorded before 1927. Title 42 expulsions (2020 to 2023) are not shown.",
+      "resourceName": "repatriations-by-year",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "People sent out of the US",
+          "tickFormat": "~s"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "fiscal_year",
+            "y": "returns",
+            "stroke": "#8b929d",
+            "filter": [
+              {
+                "field": "returns",
+                "notNull": true
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "fiscal_year",
+            "y": "removals",
+            "stroke": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "fiscal_year": 1965,
+                "v": 1500000,
+                "t": "Returns: 1.7m in 2000"
+              },
+              {
+                "fiscal_year": 1975,
+                "v": 520000,
+                "t": "Removals: 432,000 in 2013"
+              }
+            ],
+            "x": "fiscal_year",
+            "y": "v",
+            "text": "t",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 6
+          }
+        ]
+      }
+    }
+  ]
+}
