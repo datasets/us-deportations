@@ -5,7 +5,7 @@ Is Donald Trump deporting more people than his predecessors? This dataset gives 
 - **Formal deportations peaked under Obama, in a record that runs to 2024.** Removals, departures under a court or immigration order, reached 432,000 in fiscal 2013. Fiscal 2009 to 2016 saw about 3.1 million removals, fiscal 2017 to 2020 about 1.2 million.
 - **For most of the past century, most people left without an order.** Every year from 1942 to 2010 more people were returned than formally removed. Returns peaked at 1.7 million in 2000, against 190,000 removals.
 - **The pandemic brought a third kind.** Title 42 expulsions on public-health grounds sent out 1.1 million people in each of fiscal 2021 and 2022, more than removals and returns together.
-- **Since the DHS count stopped, there is only ICE's.** ICE reported 356,000 removals in fiscal 2026 up to 11 July, against 320,000 for nearly all of fiscal 2025 and 271,000 in fiscal 2024. Part of the rise is a change in counting: from fiscal 2025 ICE includes expedited removals and voluntary returns handed to it without detention, and from March 2025 Title 50 expulsions. ICE's figures cover only removals ICE carries out, so they are not comparable with the DHS-wide totals.
+- **Since the DHS count stopped, there is only ICE's.** ICE reported 356,000 removals in fiscal 2026 up to 11 July, against 320,000 for nearly all of fiscal 2025 and 271,000 in fiscal 2024. Part of the rise is changes in counting: from May 2023 ICE includes expedited removals the Border Patrol hands over for ICE flights, from fiscal 2025 expedited removals and voluntary returns handed to it without detention, and from March 2025 Title 50 expulsions. ICE's figures cover only removals ICE carries out, so they are not comparable with the DHS-wide totals.
 
 ## Data
 
@@ -13,7 +13,7 @@ Is Donald Trump deporting more people than his predecessors? This dataset gives 
 - `data/repatriations-by-month.csv`: the same by month, October 2009 to November 2024.
 - `data/ice-removals-by-year.csv`: ICE removals for fiscal 2022 to 2026, with the date each count runs to.
 
-A fiscal year runs from October to September (July to June before 1977; fiscal 1976 has 15 months). DHS rounds every figure to the nearest ten, so totals may not equal the sum of their parts.
+A fiscal year runs from October to September (July to June before 1977; fiscal 1976 has 15 months). DHS's repatriation figures are rounded to the nearest ten, so totals may not equal the sum of their parts; ICE's counts are exact.
 
 ## Method and caveats
 

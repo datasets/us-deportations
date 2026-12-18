@@ -1,7 +1,7 @@
 {
   "name": "us-deportations",
   "title": "US Deportations: Removals, Returns and Expulsions, 1892-2026",
-  "description": "Formal deportations from the US reached 432,000 in 2013, the most in a record that runs to 2024, but for most of the past century most people sent out of the country were turned back without a removal order: 1.7 million returns in 2000 alone. Removals each fiscal year since 1892, returns since 1927 and Title 42 expulsions, from the Department of Homeland Security, monthly from 2009 to 2024, and ICE's own removal counts to July 2026.",
+  "description": "Formal deportations from the US reached 432,000 in 2013, the most in a record that runs to 2024, but for most of the past century most people sent out of the country left without a removal order: 1.7 million returns in 2000 alone. Removals each fiscal year since 1892, returns since 1927 and Title 42 expulsions, from the Department of Homeland Security, monthly from 2009 to 2024, and ICE's own removal counts to July 2026.",
   "status": "enriched",
   "version": "2026.12.0",
   "keywords": [
@@ -169,7 +169,7 @@
           {
             "name": "ice_removals",
             "type": "integer",
-            "description": "Removals, returns and expulsions carried out by ICE, as ICE counts them, including people arrested by the Border Patrol and handed to ICE, but not those the Border Patrol or port officers send back themselves. From fiscal 2025 ICE also counts expedited removals and voluntary returns handed to it without detention, and from March 2025 Title 50 expulsions, so years are not like for like. Not comparable with the DHS-wide figures."
+            "description": "Removals, returns and expulsions carried out by ICE, as ICE counts them, including people arrested by the Border Patrol and handed to ICE, but not those the Border Patrol or port officers send back themselves. From 12 May 2023 ICE also counts expedited removals the Border Patrol hands over for ICE flights; from fiscal 2025 ICE also counts expedited removals and voluntary returns handed to it without detention, and from March 2025 Title 50 expulsions, so years are not like for like. Not comparable with the DHS-wide figures."
           },
           {
             "name": "data_through",
