@@ -191,7 +191,7 @@
   "views": [
     {
       "name": "removals-and-returns",
-      "title": "From 1942 to 2010 most people sent out of the US left without a deportation order",
+      "title": "From 1942 to 2010, and again from 2021 to 2024, most people sent out of the US left without a deportation order",
       "description": "People removed under an order (dark) and returned without one (grey) each fiscal year, 1892 to 2024. Returns are not recorded before 1927. Title 42 expulsions (2020 to 2023) are not shown.",
       "resourceName": "repatriations-by-year",
       "specType": "plot",

@@ -2,8 +2,8 @@ Is Donald Trump deporting more people than his predecessors? This dataset gives 
 
 ## What stands out
 
-- **Formal deportations peaked under Obama, in a record that runs to 2024.** Removals, departures under a court or immigration order, reached 432,000 in fiscal 2013. Fiscal 2009 to 2016 saw about 3.1 million removals, fiscal 2017 to 2020 about 1.2 million.
-- **For most of the past century, most people left without an order.** Every year from 1942 to 2010 more people were returned than formally removed. Returns peaked at 1.7 million in 2000, against 190,000 removals.
+- **Formal deportations peaked under Obama, in a record that runs to 2024.** Removals, departures under a court or immigration order, reached 432,000 in fiscal 2013. Fiscal 2009 to 2016 saw about 3.1 million removals, or 380,000 a year; fiscal 2017 to 2020 about 1.2 million, or 300,000 a year.
+- **For most of the past century, most people left without an order.** Every year from 1942 to 2010, and again from 2021 to 2024, more people were returned than formally removed. Returns peaked at 1.7 million in 2000, against 190,000 removals.
 - **The pandemic brought a third kind.** Title 42 expulsions on public-health grounds sent out 1.1 million people in each of fiscal 2021 and 2022, more than removals and returns together.
 - **Since the DHS count stopped, there is only ICE's.** ICE reported 356,000 removals in fiscal 2026 up to 11 July, against 320,000 for nearly all of fiscal 2025 and 271,000 in fiscal 2024. Part of the rise is changes in counting: from May 2023 ICE includes expedited removals the Border Patrol hands over for ICE flights, from fiscal 2025 expedited removals and voluntary returns handed to it without detention, and from March 2025 Title 50 expulsions. ICE's figures cover only cases ICE carries out and include voluntary returns and expulsions as well as removals under an order, so they are not comparable with the DHS-wide totals.
 
